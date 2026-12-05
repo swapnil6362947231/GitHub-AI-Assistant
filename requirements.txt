@@ -1,0 +1,6 @@
+
+fastmcp
+ollama
+streamlit
+requests
+python-dotenv
